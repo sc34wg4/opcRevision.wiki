@@ -1,8 +1,8 @@
 
-## 1. Addressing discrepancies
+## 1. Addressing Discrepancies
 ### 1.1 Discrepancies with MS Office documents
 
-+ The relationship name for digital signatures 
++ The relationship name for digital signatures in MS Office documents and the currently-published 29500-2 were different.  The ongoing revision fixed this problem.
 
 ## 1.2 Discrepancies with Microsoft Office
 
