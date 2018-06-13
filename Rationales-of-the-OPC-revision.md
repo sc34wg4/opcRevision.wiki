@@ -2,11 +2,13 @@
 ## 1. Addressing Discrepancies
 ### 1.1 Discrepancies with MS Office documents
 
-+ The relationship name for digital signatures in MS Office documents and the currently-published 29500-2 were different.  The ongoing revision fixed this problem.
+The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem.
 
-## 1.2 Discrepancies with Microsoft Office
+## 1.2 Discrepancies with Microsoft Office and IETF MIME RFCs
 
-* URI reference resolution
+The procedure for resolving relative references is described in Annex A of the currently-published 29500-2.  First, it is different from what MS Office does.   Second, it is different from  IETF MIME RFCs.
+
+The current draft separates OPC-specific preprocessing and the procedure common to IETF MIME RFCs.  The preprocessing is made non-mandatory and non-recommended.   But there is still a question why this preprocessing is needed.
 
 ## 2. Improving confusing text around part names (leftover from the BRM)
 
