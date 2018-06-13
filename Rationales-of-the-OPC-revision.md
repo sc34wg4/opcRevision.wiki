@@ -4,7 +4,7 @@
 
 The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
 
-## 1.2 Discrepancies with Microsoft Office and IETF MIME RFCs
+### 1.2 Discrepancies with Microsoft Office and IETF MIME RFCs
 
 The procedure for resolving relative references is described in Annex A of the currently-published 29500-2, but it is problematic.  First, it is different from what MS Office does.   Second, it is different from what IETF MIME RFCs specify.
 
