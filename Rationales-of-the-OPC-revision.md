@@ -1,27 +1,27 @@
 
-## Addressing discrepancies
-### Discrepancies with MS Office documents
+## 1. Addressing discrepancies
+### 1.1 Discrepancies with MS Office documents
 
-* Namespace name
++ The relationship name for digital signatures 
 
-## Discrepancies with Microsoft Office
+## 1.2 Discrepancies with Microsoft Office
 
 * URI reference resolution
 
-## Improving confusing text around part names (leftover from the BRM)
+## 2. Improving confusing text around part names (leftover from the BRM)
 
-## Addressing conformance issues (leftover from the BRM)
+## 3. Addressing conformance issues (leftover from the BRM)
 
-## Clarifications
+## 4. Clarifications
 
-### Terminology
+### 4.1 Terminology
 
-### Base URI clarification
+### 4.2 Base URI clarification
 
-### Digital Signature Clarification
+### 4.3 Digital Signature Clarification
 
-### Abstract package model clarficiation
+### 4.4 Abstract package model clarficiation
 
-### Physical package model clarficiation
+### 4.5 Physical package model clarficiation
 
-### Physical package model clarficiation
+### 4.6 Physical package model clarficiation
