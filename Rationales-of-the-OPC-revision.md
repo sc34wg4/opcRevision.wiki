@@ -1,3 +1,97 @@
+# Rationales of the OPC revision
+
+## Part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters
+
+The biggest motivation for revising OPC is to address issues around part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters.
+
+### History
+
+#### Defect Reports
+
+<table border=0 cellpadding=0 cellspacing=0>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0280.docx?cid=c8ba0861dc5e4adc">09-0280</a></td>
+  <td>9-Sep-2009</td>
+  <td>OPC: Non-ASCII
+  characters in Part Names</span></td>
+ </tr>
+ <tr>
+  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0283.docx?cid=c8ba0861dc5e4adc">09-0283</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: Inconsistencies between
+  Clause 9.1 and Annex A</span></td>
+ </tr>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0284.docx?cid=c8ba0861dc5e4adc">09-0284</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: part-URI and part-IRI grammar
+  productions</span></td>
+ </tr>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0285.docx?cid=c8ba0861dc5e4adc">09-0285</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: Use of Terms “Part URI” and
+  “Part IRI”</span></td>
+ </tr>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0286.docx?cid=c8ba0861dc5e4adc">09-0286</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: The syntax of
+  &quot;references&quot;</span></td>
+ </tr>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0291.docx?cid=c8ba0861dc5e4adc">09-0291</td>
+  <td>9-Sep-2009</td>  <td >OPC: Use of term &quot;Unicode
+  string&quot;</span></td>
+ </tr>
+ <tr>
+  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0292.docx?cid=c8ba0861dc5e4adc">09-0292</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: Space characters in part names</span></td>
+ </tr>
+ <tr>
+  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0293.docx?cid=c8ba0861dc5e4adc">09-0293</td>
+  <td>9-Sep-2009</td>
+  <td >OPC: pack URI scheme</span></td>
+ </tr>
+ <tr>
+  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2010/DR-10-0015.docx?cid=c8ba0861dc5e4adc">10-0015</td>
+  <td align=center>17-May-2010</td>
+  <td >OPC: Relationship Markup</span></td>
+ </tr>
+</table>
+
+#### [Harmonizing OPC with Web Addresses and ZIP](https://isotc.iso.org/livelink/livelink?func=ll&objId=16691699&objAction=Open&viewType=1), SC34/WG4 N0148 (2010-09)
+
+This personal contribution by Murata studies the use of non-ASCII characters in OOXML, IETF URI/IRI RFCs, and W3C LEIRI Note.
+
+#### [Improving Part 2 in reply to DRs](https://isotc.iso.org/livelink/livelink?func=ll&objId=16688470&objAction=Open&viewType=1), SC34/WG4 N0207 (2011-09)
+
+This Japanese national body contribution studied relevant DRs including those listed above and
+asserted that a revision is needed for addressing them.
+
+#### [Minutes of the Bellevue WG4 meeting](https://isotc.iso.org/livelink/livelink?func=ll&objId=16682967&objAction=Open&viewType=1) (2013-06-17/20)
+
+In the Bellevue meeting (2013-06-17/20), WG4 extensively discussed
+these DRs and even studied MS Office and .Net implemetnations.  Chris
+Rae, John Haug,  Jim Thatcher, and original OPC designers were involved in this
+dicussion.  The current OPC draft is based on consensus in this meeting.
+
+
+### Difficulties
+
+Why is this revision so hard?  There are several reasons:
+
+- RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as they should.
+- OOXML documents and XPS documents use different conventions for
+  referencing parts.
+- MS Office and .Net exhibit different behaviors.
+- The first edition of ISO/IEC 29500-2 specifies behaviours different from all of these 
+mentioned above.
+- Pack URIs have been frowned at and eventually rejected by IETF.
+- Non-ASCII characters were introduced after the DIS ballot.
+- The first edition of ISO/IEC 29500-2 was very unclear.
+
 
 ## 1. Addressing Discrepancies
 ### 1.1 Discrepancies with MS Office documents
