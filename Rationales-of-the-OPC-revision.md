@@ -110,156 +110,51 @@ The relationship type for digital signatures in MS Office documents and that in 
 ### 4.6 Physical package model clarficiation
 
 <table border=0 cellpadding=0 cellspacing=0>
-  <col>
-   <col>
- <col span=4>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0280.docx?cid=c8ba0861dc5e4adc">09-0280</a></td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
-  <td>OPC: Non-ASCII
-  characters in Part Names</span></td>
- </tr>
- <tr>
-  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0283.docx?cid=c8ba0861dc5e4adc">09-0283</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Technical defect</td>
-  <td >OPC: Inconsistencies between
-  Clause 9.1 and Annex A</span></td>
- </tr>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0284.docx?cid=c8ba0861dc5e4adc">09-0284</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
-  <td >OPC: part-URI and part-IRI grammar
-  productions</span></td>
- </tr>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0285.docx?cid=c8ba0861dc5e4adc">09-0285</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
-  <td >OPC: Use of Terms “Part URI” and
-  “Part IRI”</span></td>
- </tr>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0286.docx?cid=c8ba0861dc5e4adc">09-0286</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
-  <td >OPC: The syntax of
-  &quot;references&quot;</span></td>
- </tr>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0291.docx?cid=c8ba0861dc5e4adc">09-0291</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
-  <td >OPC: Use of term &quot;Unicode
-  string&quot;</span></td>
- </tr>
- <tr>
-  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0292.docx?cid=c8ba0861dc5e4adc">09-0292</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Technical defect</td>
-  <td >OPC: Space characters in part names</span></td>
- </tr>
- <tr>
-  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0293.docx?cid=c8ba0861dc5e4adc">09-0293</td>
-  <td>9-Sep-2009</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Technical defect</td>
-  <td >OPC: pack URI scheme</span></td>
- </tr>
- <tr>
-  <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2010/DR-10-0015.docx?cid=c8ba0861dc5e4adc">10-0015</td>
-  <td align=center>17-May-2010</td>
-  <td>GB</td>
-  <td>Alex Brown</td>
-  <td>Technical defect</td>
-  <td >OPC: Relationship Markup</span></td>
- </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2010/DR-10-0043.docx?cid=c8ba0861dc5e4adc">10-0043</td>
   <td>11-Oct-2010</td>
-  <td>GB</td>
-  <td>　</td>
-  <td>Request for clarification</td>
   <td >OPC: Non-ambiguity of DC
   identifiers</td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2010/DR-10-0048.docx?cid=c8ba0861dc5e4adc">10-0048</td>
   <td>11-Oct-2010</td>
-  <td>GB</td>
-  <td>Murata-san</td>
-  <td>Request for clarification</td>
   <td >OPC: Processing model for handling
   ZIP encryption</span></td>
  </tr>
  <tr>
   <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2011/DR-11-0029.docx?cid=c8ba0861dc5e4adc">11-0029</td>
   <td>25-Sep-2011</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Technical defect</td>
   <td >OPC: Do not copy text or schemas
   from W3C XML Signature</span></td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2011/DR-11-0030.docx?cid=c8ba0861dc5e4adc">11-0030</td>
   <td>25-Sep-2011</td>
-  <td>JP</td>
-  <td>Rex Jaeschke</td>
-  <td>Technical defect</td>
   <td >OPC: Obsolete version of W3C XML
   Digital Signature 1.0</span></td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2011/DR-11-0031.docx?cid=c8ba0861dc5e4adc">11-0031</td>
   <td>25-Sep-2011</td>
-  <td>JP</td>
-  <td>Murata-san</td>
-  <td>Technical defect</td>
   <td >OPC: Use official RELAX NG schemas
   from W3C</span></td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2012/DR-12-0001.docx?cid=c8ba0861dc5e4adc">12-0001</td>
   <td>12-Jan-2012</td>
-  <td>Ecma</td>
-  <td>Rex Jaeschke</td>
-  <td>Editorial defect</td>
   <td >OPC: Correct Spelling of
   “relationship part”</span></td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2013/DR-13-0002.docx?cid=c8ba0861dc5e4adc">13-0002</td>
   <td>4-Jan-2013</td>
-  <td>Editor</td>
-  <td>Rex Jaeschke</td>
-  <td>Editorial defect</td>
   <td >OPC: Issues with Conformance
   Guidelines</span></td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2014/DR-14-0001.docx?cid=c8ba0861dc5e4adc">14-0001</td>
   <td>17-Jan-2014</td>
-  <td>Ecma</td>
-  <td>Rex Jaeschke</td>
-  <td>Editorial defect</td>
   <td class=xl92>OPC: Annex H Cleanup</span></td>
  </tr>
 </table>
