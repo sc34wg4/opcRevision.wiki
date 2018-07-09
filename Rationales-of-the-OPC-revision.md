@@ -72,26 +72,24 @@ asserted that a revision is needed for addressing them.
 #### [Minutes of the Bellevue WG4 meeting](https://isotc.iso.org/livelink/livelink?func=ll&objId=16682967&objAction=Open&viewType=1) (2013-06-17/20)
 
 In the Bellevue meeting (2013-06-17/20), WG4 extensively discussed
-these DRs and even studied MS Office and .Net implemetnations.  Chris
+these DRs and even studied MS Office and .Net implementations.  Chris
 Rae, John Haug,  Jim Thatcher, and original OPC designers were involved in this
-dicussion.  The current OPC draft is based on consensus in this meeting.
+discussion.  The current OPC draft is based on consensus in this meeting.
 
 
 ### Difficulties
 
-Why is this revision so hard?  There are several reasons:
+Why is this topic so hard?  There are several reasons:
 
-- RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as they should.
+- RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as we hope.
 - OOXML documents and XPS documents use different conventions for
   referencing parts.
 - MS Office and .Net exhibit different behaviors.
-- The first edition of ISO/IEC 29500-2 specifies behaviours different from all of these 
-mentioned above.
+- The first edition of ISO/IEC 29500-2 specifies behaviors different from those mentioned above.
 - Pack URIs have been frowned at and eventually rejected by IETF.
-- Non-ASCII characters were introduced after the DIS ballot.
+- Non-ASCII characters were introduced after the DIS ballot in a hurry.
 - The first edition of ISO/IEC 29500-2 was very unclear.
 
-The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
 
 ## 3. Addressing conformance issues (leftover from the BRM)
 
@@ -102,6 +100,8 @@ The relationship type for digital signatures in MS Office documents and that in 
 ### 4.2 Base URI clarification
 
 ### 4.3 Digital Signature Clarification
+
+Note: The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
 
 ### 4.4 Abstract package model clarficiation
 
