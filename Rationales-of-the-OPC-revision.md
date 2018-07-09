@@ -1,4 +1,3 @@
-# Rationales of the OPC revision
 
 ## Part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters
 
