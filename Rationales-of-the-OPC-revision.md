@@ -95,10 +95,14 @@ Why is this topic so hard?  There are several reasons:
   referencing parts.
 - MS Office and .Net exhibit different behaviors.
 - The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
-- Pack URIs have been frowned at and eventually rejected by IETF.
 - Non-ASCII characters were introduced after the DIS ballot in a hurry.
-- The first edition of ISO/IEC 29500-2 was very unclear.  It took a lot of time for WG4 to understand the intention.
+- t took a lot of time for WG4 to understand the intention.
 
+### Solutions and Remaining Issues
+
+WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, a new subclause "Resolving Relative References" has been added, part Relationship parts and package Relationship parts are distinguished, and base IRIs are clearly defined.  
+
+However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know behaviours of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
 ## 3. Addressing conformance issues (leftover from the BRM)
 
