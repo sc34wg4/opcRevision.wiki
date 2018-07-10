@@ -13,18 +13,21 @@ The biggest motivation for revising OPC is to address issues around part names, 
   <td>9-Sep-2009</td>
   <td>OPC: Non-ASCII
   characters in Part Names</span></td>
+<td>Clause 4 and Annex A disallows non-ASCII characters in part names, while 9.1.1.1 allows them.</td>
  </tr>
  <tr>
   <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0283.docx?cid=c8ba0861dc5e4adc">09-0283</td>
   <td>9-Sep-2009</td>
   <td >OPC: Inconsistencies between
   Clause 9.1 and Annex A</span></td>
+<td>There are duplications in §9.1 and §A. Furthermore, the terminology in §9.1 and that in §A are slightly different. For example, "Part IRI" and "Part URI" in §9.1 are never used in §A.</td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0284.docx?cid=c8ba0861dc5e4adc">09-0284</td>
   <td>9-Sep-2009</td>
   <td >OPC: part-URI and part-IRI grammar
   productions</span></td>
+<td>It is not clear where in the BNFs in RFC 3986, RFC 3987, or Appendix A the non-terminals part-URI and part-IRI occur.  Are they URIs?</td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0285.docx?cid=c8ba0861dc5e4adc">09-0285</td>
