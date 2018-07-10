@@ -3,9 +3,7 @@
 
 The biggest motivation for revising OPC is to address issues around part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters.
 
-### History
-
-#### Defect Reports
+### Defect Reports
 
 <table border=0 cellpadding=0 cellspacing=0>
  <tr>
@@ -27,41 +25,49 @@ The biggest motivation for revising OPC is to address issues around part names, 
   <td>9-Sep-2009</td>
   <td >OPC: part-URI and part-IRI grammar
   productions</span></td>
-<td>It is not clear where in the BNFs in RFC 3986, RFC 3987, or Appendix A the non-terminals part-URI and part-IRI occur.  Are they URIs?</td>
+<td>It is not clear where in the BNFs in RFC 3986, RFC 3987, or Appendix A the non-terminals part-URI and part-IRI occur.  </td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0285.docx?cid=c8ba0861dc5e4adc">09-0285</td>
   <td>9-Sep-2009</td>
   <td >OPC: Use of Terms “Part URI” and
-  “Part IRI”</span></td>
+  “Part IRI”</td>
+<td>The term "Part IRI" is very misleading. It sounds like a particular type of IRI, but it actually means those parts of IRIs which specify OPC part names. Likewise, the term "Part URI" is also misleading.</td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0286.docx?cid=c8ba0861dc5e4adc">09-0286</td>
   <td>9-Sep-2009</td>
   <td >OPC: The syntax of
-  &quot;references&quot;</span></td>
+  &quot;references&quot;</td>
+<td>The syntax of "references" is never clearly stated. What is a reference? Is it a part of relative LEIRI, IRI, or URI references?</td>
  </tr>
  <tr>
   <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0291.docx?cid=c8ba0861dc5e4adc">09-0291</td>
   <td>9-Sep-2009</td>  <td >OPC: Use of term &quot;Unicode
-  string&quot;</span></td>
+  string&quot;</td>
+<td>It is not clear why the term "Unicode string" has to be introduced here. Moreover, its syntax is quite unclear.</td>
  </tr>
  <tr>
   <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0292.docx?cid=c8ba0861dc5e4adc">09-0292</td>
   <td>9-Sep-2009</td>
-  <td >OPC: Space characters in part names</span></td>
+  <td >OPC: Space characters in part names</td>
+<td>It is not clear whether the space character is allowed as part of OPC part name.</td>
  </tr>
  <tr>
   <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2009/DR-09-0293.docx?cid=c8ba0861dc5e4adc">09-0293</td>
   <td>9-Sep-2009</td>
   <td >OPC: pack URI scheme</span></td>
+<td>Although the pack URI scheme has been registered as a provisional scheme at IANA, its definition appears in an Internet Draft rather than an RFC. The latest Internet Draft has expired in August 2009.  Furthermore, the registration of the pack scheme at IANA has been changed from "provisional" to "historical" since the Internet Draft mistakenly allowed ":" as part of an authority.
  </tr>
  <tr>
   <td ><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2010/DR-10-0015.docx?cid=c8ba0861dc5e4adc">10-0015</td>
   <td align=center>17-May-2010</td>
-  <td >OPC: Relationship Markup</span></td>
+  <td>OPC: Relationship Markup</td>
+<td>It is not clear how relative URIs (which are values of the Target attribute) are resolved.</td>
  </tr>
 </table>
+
+### History
 
 #### [Harmonizing OPC with Web Addresses and ZIP](https://isotc.iso.org/livelink/livelink?func=ll&objId=16691699&objAction=Open&viewType=1), SC34/WG4 N0148 (2010-09)
 
@@ -88,10 +94,10 @@ Why is this topic so hard?  There are several reasons:
 - OOXML documents and XPS documents use different conventions for
   referencing parts.
 - MS Office and .Net exhibit different behaviors.
-- The first edition of ISO/IEC 29500-2 specifies behaviors different from those mentioned above.
+- The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
 - Pack URIs have been frowned at and eventually rejected by IETF.
 - Non-ASCII characters were introduced after the DIS ballot in a hurry.
-- The first edition of ISO/IEC 29500-2 was very unclear.
+- The first edition of ISO/IEC 29500-2 was very unclear.  It took a lot of time for WG4 to understand the intention.
 
 
 ## 3. Addressing conformance issues (leftover from the BRM)
