@@ -104,6 +104,20 @@ WG4 has addressed most of the problems identified by the above DRs by thoroughly
 However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
 ## 3. Addressing conformance issues (leftover from the BRM)
+<table border=0 cellpadding=0 cellspacing=0>
+
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2013/DR-13-0002.docx?cid=c8ba0861dc5e4adc">13-0002</td>
+  <td>4-Jan-2013</td>
+  <td >OPC: Issues with Conformance
+  Guidelines</span></td>
+ </tr>
+ <tr>
+  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2014/DR-14-0001.docx?cid=c8ba0861dc5e4adc">14-0001</td>
+  <td>17-Jan-2014</td>
+  <td class=xl92>OPC: Annex H Cleanup</span></td>
+ </tr>
+</table>
 
 ## 4. Clarifications
 
@@ -159,14 +173,4 @@ Note: The relationship type for digital signatures in MS Office documents and th
   “relationship part”</span></td>
  </tr>
  <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2013/DR-13-0002.docx?cid=c8ba0861dc5e4adc">13-0002</td>
-  <td>4-Jan-2013</td>
-  <td >OPC: Issues with Conformance
-  Guidelines</span></td>
- </tr>
- <tr>
-  <td><a href="https://onedrive.live.com/view.aspx/Public%20Documents/2014/DR-14-0001.docx?cid=c8ba0861dc5e4adc">14-0001</td>
-  <td>17-Jan-2014</td>
-  <td class=xl92>OPC: Annex H Cleanup</span></td>
- </tr>
 </table>
