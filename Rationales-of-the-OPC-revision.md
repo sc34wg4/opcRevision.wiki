@@ -1,7 +1,7 @@
 
 ## Part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters
 
-The biggest motivation for revising OPC is to address issues around part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters.  Apple did have a bug (see [this bug report](https://bitbucket.org/openpyxl/openpyxl/issues/677/cant-read-multi-sheet-file-in-macos)  for openpyxl) due to these issues.
+The biggest motivation for revising OPC is to address issues around part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters.  Numbers/Preview/QuickLook of Apple did have a bug (see [this bug report](https://bitbucket.org/openpyxl/openpyxl/issues/677/cant-read-multi-sheet-file-in-macos)  for openpyxl) due to these issues.
 
 ### Defect Reports
 
