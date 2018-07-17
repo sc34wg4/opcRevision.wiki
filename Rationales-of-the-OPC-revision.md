@@ -125,7 +125,7 @@ In the BRM, it was agreed that OPC conformance is purely syntactical.  However, 
  </tr>
 </table>
 
-### 2.3 Solutions and Remaining Issues
+### 2.2 Solutions and Remaining Issues
 
 Wherever possible, WG4 has rewritten requirements on programs as those on data. 	
 
@@ -133,11 +133,11 @@ Wherever possible, WG4 has rewritten requirements on programs as those on data.
 
 ### 3.1 Terminology
 
-WG4 removed terms that are not used by any normative clauses, and then reorganized the remaining terms by subclauses.
+WG4 removed terms that are not used by any normative clauses and then reorganized the remaining terms by subclauses.
 
 ### 3.2 Core Properties
 
-WG4 replaced diagrams by normative prose, which clearly specifies requirements.
+WG4 replaced diagrams with normative prose, which clearly specifies requirements.
 
 ### 3.3 Digital Signature Clarification
 
