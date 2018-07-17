@@ -91,8 +91,8 @@ discussion.  The current OPC draft is based on consensus in this meeting.
 Why is this topic so hard?  There are several reasons:
 
 - RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as we hope.
-- OOXML documents and XPS documents use different conventions for
-  referencing parts.
+- Relative references in non-Relationships parts and those in Relationships parts need different base URIs, when the target mode is not external.
+- OOXML documents and XPS documents use different conventions for referencing parts.
 - MS Office and .Net exhibit different behaviors.
 - The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
 - Non-ASCII characters were introduced after the DIS ballot in a hurry.
