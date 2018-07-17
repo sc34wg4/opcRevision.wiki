@@ -1,9 +1,9 @@
 
-## Part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters
+## 1. Part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters
 
 The biggest motivation for revising OPC is to address issues around part names, references, pack URIs, base URIs, resolution of relative references, and non-ASCII characters.  Numbers/Preview/QuickLook of Apple did have a bug (see [this bug report](https://bitbucket.org/openpyxl/openpyxl/issues/677/cant-read-multi-sheet-file-in-macos)  for openpyxl) due to these issues.
 
-### Defect Reports
+### 1.1 Defect Reports
 
 <table border=0 cellpadding=0 cellspacing=0>
  <tr>
@@ -67,7 +67,7 @@ The biggest motivation for revising OPC is to address issues around part names, 
  </tr>
 </table>
 
-### History
+### 1.2 History
 
 #### [Harmonizing OPC with Web Addresses and ZIP](https://isotc.iso.org/livelink/livelink?func=ll&objId=16691699&objAction=Open&viewType=1), SC34/WG4 N0148 (2010-09)
 
@@ -86,7 +86,7 @@ Rae, John Haug,  Jim Thatcher, and original OPC designers were involved in this
 discussion.  The current OPC draft is based on consensus in this meeting.
 
 
-### Difficulties
+### 1.3 Difficulties
 
 Why is this topic so hard?  There are several reasons:
 
@@ -97,13 +97,19 @@ Why is this topic so hard?  There are several reasons:
 - The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
 - Non-ASCII characters were introduced after the DIS ballot in a hurry.
 
-### Solutions and Remaining Issues
+### 1.4 Solutions and Remaining Issues
 
 WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, 1) a new subclause "Resolving Relative References" has been added; 2) part Relationship parts and package Relationship parts are distinguished; 3) base IRIs are clearly defined for part Relationship parts and package Relationship parts depending on the target mode.  
 
 However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
-## 3. Addressing conformance issues (leftover from the BRM)
+## 2. Addressing conformance issues (leftover from the BRM)
+
+In the BRM, it was agreed that OPC conformance is purely syntactical.  However, for the lack of time, many requirements in  OPC were _not_ rewritten as requirements on data, as implied by this sentence in the published 29500-2: &ldquo;Conformance requirements written as requirements for package implementers (e.g., M1.1) are document conformance requirements&rdquo;.
+
+
+### 2.1 Defect Reports 
+
 <table border=0 cellpadding=0 cellspacing=0>
 
  <tr>
@@ -119,21 +125,25 @@ However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, s
  </tr>
 </table>
 
-## 4. Clarifications
+### 2.3 Solutions and Remaining Issues
 
-### 4.1 Terminology
+Wherever possible, WG4 has rewritten requirements on programs as those on data. 	
 
-We have removed several terms that are not used by any normative clauses.
+## 3. Clarifications
 
-### 4.2 Core Properties
+### 3.1 Terminology
 
-### 4.3 Digital Signature Clarification
+WG4 removed terms that are not used by any normative clauses, and then reorganized the remaining terms by subclauses.
+
+### 3.2 Core Properties
+
+WG4 replaced diagrams by normative prose, which clearly specifies requirements.
+
+### 3.3 Digital Signature Clarification
 
 Note: The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
 
-### 4.5 Physical package model clarficiation
 
-### 4.6 Physical package model clarficiation
 
 <table border=0 cellpadding=0 cellspacing=0>
  <tr>
