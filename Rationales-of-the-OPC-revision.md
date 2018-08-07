@@ -91,7 +91,7 @@ discussion.  The current OPC draft is based on consensus in this meeting.
 Why is this topic so hard?  There are several reasons:
 
 - RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as we hope.
-- Relative references in non-Relationships parts and those in Relationships parts need different base URIs, when the target mode is not external.
+- Relative references in non-Relationships parts and those in Relationships parts need different base URIs　(when the target mode is not external).
 - OOXML documents and XPS documents use different conventions for referencing parts.
 - MS Office and .Net exhibit different behaviors.
 - The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
@@ -141,8 +141,7 @@ WG4 replaced diagrams with normative prose, which clearly specifies requirements
 
 ### 3.3 Digital Signature Clarification
 
-Note: The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
-
+As part of this revision, the addition of XAdES digital signatures was planned.  However, WG4 finally decided that this revision does not introduce any new features.  Lots of clarifications were made though. 
 
 
 <table border=0 cellpadding=0 cellspacing=0>
@@ -184,3 +183,6 @@ Note: The relationship type for digital signatures in MS Office documents and th
  </tr>
  <tr>
 </table>
+
+Note: The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
+
