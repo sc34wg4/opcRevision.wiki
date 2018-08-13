@@ -91,7 +91,7 @@ discussion.  The current OPC draft is based on consensus in this meeting.
 Why is this topic so hard?  There are several reasons:
 
 - RFC 3986, RFC 3987, and WHATWG URL Spec are not as good as we hope.
-- Relative references in non-Relationships parts and those in Relationships parts need different base URIs　(when the target mode is not external).
+- Relative references in non-Relationships parts and those in Relationships parts need different base URIs (when the target mode is not external).
 - OOXML documents and XPS documents use different conventions for referencing parts.
 - MS Office and .Net exhibit different behaviors.
 - The first edition of ISO/IEC 29500-2 specifies behaviors different from any of those mentioned above.
@@ -101,7 +101,7 @@ Why is this topic so hard?  There are several reasons:
 
 WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, 1) a new subclause "Resolving Relative References" has been added; 2) part Relationship parts and package Relationship parts are distinguished; 3) base IRIs are clearly defined for part Relationship parts and package Relationship parts depending on the target mode.  
 
-However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
+However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know the behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
 ## 2. Addressing conformance issues (leftover from the BRM)
 
@@ -125,7 +125,7 @@ In the BRM, it was agreed that OPC conformance is purely syntactical.  However, 
  </tr>
 </table>
 
-### 2.2 Solutions and Remaining Issues
+### 2.2 Solutions
 
 Wherever possible, WG4 has rewritten requirements on programs as those on data. 	
 
@@ -141,7 +141,7 @@ WG4 replaced diagrams with normative prose, which clearly specifies requirements
 
 ### 3.3 Digital Signature Clarification
 
-As part of this revision, the addition of XAdES digital signatures was planned.  However, WG4 finally decided that this revision does not introduce any new features.  Lots of clarifications were made though. 
+As part of this revision, the addition of XAdES digital signatures was planned.  However, WG4 finally decided that this revision does not introduce any new features.  Lots of clarifications were made though, as requested by DRs:
 
 
 <table border=0 cellpadding=0 cellspacing=0>
