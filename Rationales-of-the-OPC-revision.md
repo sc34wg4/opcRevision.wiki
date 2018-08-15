@@ -101,7 +101,7 @@ Why is this topic so hard?  There are several reasons:
 
 WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, 1) a new subclause "Resolving Relative References" has been added; 2) part Relationship parts and package Relationship parts are distinguished; 3) base IRIs are clearly defined for part Relationship parts and package Relationship parts depending on the target mode.  Pack URIs are defined in Clause 8 rather than an annex.
 
-However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know the behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
+However, DRs 09-0286 and 09-0291 have not been completely addressed, since WG4 does not know the behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
 ## 2. Addressing conformance issues (leftover from the BRM)
 
