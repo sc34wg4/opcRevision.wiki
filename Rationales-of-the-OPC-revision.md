@@ -141,11 +141,11 @@ WG4 removed terms that are not used by any normative clauses and then reorganize
 
 ### 3.2 Physical Package Model
 
-The clause for physical packages has been renamed as "Clause 9 Physical Package Model".  Its content has been improved by introducing interleaving before logical item names.  Percend-encoding and un-percent encoding of non-ASCII characters are explicitly introduced in Subclause 9.3.
+The clause for physical packages has been renamed as "Clause 9 Physical Package Model".  Interleaving is introduced before logical item names.  Percent-encoding and un-percent encoding of non-ASCII characters are explicitly introduced in Subclause 9.3.
 
 ### 3.3 Core Properties
 
-WG4 replaced diagrams with normative prose, which clearly specifies requirements.
+Diagrams are replaced with normative prose, which clearly specifies requirements.
 
 ### 3.4 Digital Signatures
 
@@ -196,6 +196,6 @@ Note: The relationship type for digital signatures in MS Office documents and th
 
 ## 4. Misc
 
-The clause for acronyms and abbriviations were dropped, since it does not make sense to for an ISO/IEC standard to define "ISO" and "IEC".
+The clause for acronyms and abbreviations were dropped since it does not make sense to for an ISO/IEC standard to define "ISO" and "IEC".
 
-Schemas are not incoporated but rather referenced by URI.
+Schemas are not incorporated but rather referenced by URI.
