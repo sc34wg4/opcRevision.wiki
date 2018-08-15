@@ -99,7 +99,7 @@ Why is this topic so hard?  There are several reasons:
 
 ### 1.4 Solutions and Remaining Issues
 
-WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, 1) a new subclause "Resolving Relative References" has been added; 2) part Relationship parts and package Relationship parts are distinguished; 3) base IRIs are clearly defined for part Relationship parts and package Relationship parts depending on the target mode.  
+WG4 has addressed most of the problems identified by the above DRs by thoroughly rewriting the clause for the Abstract Package Model.  In particular, 1) a new subclause "Resolving Relative References" has been added; 2) part Relationship parts and package Relationship parts are distinguished; 3) base IRIs are clearly defined for part Relationship parts and package Relationship parts depending on the target mode.  Pack URIs are defined in Clause 8 rather than an annex.
 
 However, DRs 09-0286, 09-0291, and 09-0292 have not been completely addressed, since WG4 does not know the behaviors of all implementations of OPC.  09-0293 requires further work at IANA after the publication of the revised OPC.	
 
@@ -127,7 +127,11 @@ In the BRM, it was agreed that OPC conformance is purely syntactical.  However, 
 
 ### 2.2 Solutions
 
-Wherever possible, WG4 has rewritten requirements on programs as those on data. 	
+Wherever possible, WG4 has rewritten requirements on programs as those on data.
+
+The informative annex for summarizaing guidelines for meeting conformance has been dropped.
+
+The clause for conformance was moved from Clause 2 to Clause 6, since ISO/IEC editing directives require that Clause 2 be "Normative References".
 
 ## 3. Clarifications
 
@@ -135,11 +139,15 @@ Wherever possible, WG4 has rewritten requirements on programs as those on data.
 
 WG4 removed terms that are not used by any normative clauses and then reorganized the remaining terms by subclauses.
 
-### 3.2 Core Properties
+### 3.2 Physical Package Model
+
+The clause for physical packages has been renamed as "Clause 9 Physical Package Model".  Its content has been improved by introducing interleaving before logical item names.  Percend-encoding and un-percent encoding of non-ASCII characters are explicitly introduced in Subclause 9.3.
+
+### 3.3 Core Properties
 
 WG4 replaced diagrams with normative prose, which clearly specifies requirements.
 
-### 3.3 Digital Signature Clarification
+### 3.4 Digital Signatures
 
 As part of this revision, the addition of XAdES digital signatures was planned.  However, WG4 finally decided that this revision does not introduce any new features.  Lots of clarifications were made though, as requested by DRs:
 
@@ -186,3 +194,8 @@ As part of this revision, the addition of XAdES digital signatures was planned. 
 
 Note: The relationship type for digital signatures in MS Office documents and that in the currently-published 29500-2 are different.  The ongoing revision fixed this problem by updating the relationship type.
 
+## 4. Misc
+
+The clause for acronyms and abbriviations were dropped, since it does not make sense to for an ISO/IEC standard to define "ISO" and "IEC".
+
+Schemas are not incoporated but rather referenced by URI.
