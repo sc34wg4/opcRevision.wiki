@@ -10,7 +10,7 @@ Reviewer Instructions:
 
 4. Following these instructions is rationale as why this specification is being revised. 
 
-5. On 2018-11-01 at 13:00 GMT, there will be a 1-hour Zoom-based teleconference for reviewers to ask questions regarding this specification.  
+5. On 2018-11-01 at 13:00 GMT or https://www.timeanddate.com/worldclock/fixedtime.html?iso=20181101T13, there will be a 1-hour Zoom-based teleconference for reviewers to ask questions regarding this specification.  
   * You may join from PC, Mac, Linux, iOS, or Android: https://zoom.us/j/766743426 <br>
   * Or iPhone one tap:     USA: + 14086380986 ,, 766743426 # or + 16465588665 ,, 766743426 # <br>
   * Or phone:     Dial: <br>     
