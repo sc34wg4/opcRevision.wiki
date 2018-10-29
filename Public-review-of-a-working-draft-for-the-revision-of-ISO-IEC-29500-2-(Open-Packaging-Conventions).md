@@ -1,4 +1,4 @@
-A [working draft](https://isotc.iso.org/livelink/livelink?func=ll&objId=16474211&objAction=browse&viewType=1) of the revision of Open Packaging Conventions (ISO/IEC 29500-2) is available for a public review that runs from 2018-10-02 through 2019-02-01. 
+A [working draft](https://isotc.iso.org/livelink/livelink?func=ll&objId=16474211&objAction=browse&viewType=1) for the revision of Open Packaging Conventions (ISO/IEC 29500-2) is available for a public review that runs from 2018-10-02 through 2019-02-01. 
 
 Reviewer Instructions: 
 
